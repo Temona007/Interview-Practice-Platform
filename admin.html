@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Panel | Interview Practice Platform</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="app-header">
+    <nav class="nav">
+      <a href="index.html" class="logo">InterviewPrep</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="interview.html">Interview</a></li>
+        <li><a href="coding.html">Coding</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="admin.html" class="active">Admin</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="container">
+    <h1 style="margin-bottom: 1.5rem">Admin Panel</h1>
+
+    <div class="admin-grid">
+      <div class="interview-panel">
+        <h2>Platform Metrics</h2>
+        <div class="dashboard-grid" style="margin-bottom: 1rem">
+          <div class="stat-card">
+            <div class="value" id="totalUsers">0</div>
+            <div class="label">Total Users</div>
+          </div>
+          <div class="stat-card">
+            <div class="value" id="adminTotalSessions">0</div>
+            <div class="label">Total Sessions</div>
+          </div>
+          <div class="stat-card">
+            <div class="value" id="avgDuration">-</div>
+            <div class="label">Avg Duration</div>
+          </div>
+        </div>
+        <h3 style="font-size: 1rem; margin: 1rem 0 0.5rem">Popular Questions</h3>
+        <ul class="questions-list" id="popularQuestions">
+          <!-- Filled by JS -->
+        </ul>
+      </div>
+
+      <div class="interview-panel">
+        <h2>Manage Questions</h2>
+        <p class="text-muted" style="margin-bottom: 1rem">Behavioral questions in the system (demo data)</p>
+        <ul class="questions-list" id="behavioralList">
+          <!-- Filled by JS -->
+        </ul>
+        <p class="text-muted" style="margin: 1rem 0 0.5rem">System Design questions</p>
+        <ul class="questions-list" id="systemList">
+          <!-- Filled by JS -->
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

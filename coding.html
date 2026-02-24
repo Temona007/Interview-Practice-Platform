@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coding Environment | Interview Practice Platform</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="app-header">
+    <nav class="nav">
+      <a href="index.html" class="logo">InterviewPrep</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="interview.html">Interview</a></li>
+        <li><a href="coding.html" class="active">Coding</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="admin.html">Admin</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="container">
+    <div class="coding-layout">
+      <div class="interview-panel">
+        <h2>Problem</h2>
+        <div id="problemSelect">
+          <select id="problemDropdown" style="padding: 0.5rem 1rem; border-radius: 8px; border: 1px solid var(--border); font-size: 1rem;">
+            <!-- Filled by JS -->
+          </select>
+        </div>
+        <div id="problemDescription" class="question-card" style="margin-top: 1rem;">
+          <!-- Filled by JS -->
+        </div>
+        <div class="hints-section">
+          <h3 style="font-size: 1rem; margin-bottom: 0.5rem">Hints</h3>
+          <div id="hintButtons"></div>
+          <div id="hintContent" class="hint-content" style="display:none"></div>
+        </div>
+        <div class="test-results" id="testResults"></div>
+      </div>
+
+      <div class="interview-panel">
+        <h2>Code Editor</h2>
+        <textarea id="codeEditor" class="code-editor" placeholder="Write your solution here..."></textarea>
+        <div style="margin-top: 1rem; display: flex; gap: 0.5rem;">
+          <button class="btn btn-primary" id="runTests">Run Tests</button>
+          <button class="btn btn-secondary" id="resetCode">Reset</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/coding.js"></script>
+</body>
+</html>
